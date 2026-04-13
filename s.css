@@ -1,0 +1,95 @@
+
+  * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: #252525;
+    color: #fff;
+}
+
+
+.block {
+    position: absolute;
+    background-color: #fff;
+    color: #000;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    top: calc(50% - 50px);
+    left: calc(50% - 100px);
+    padding-top: 10px;
+    border-radius: 10px;
+}
+
+.block__row {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.block__btn {
+    padding: 5px 15px;
+    background-color: greenyellow;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.block__btn:hover {
+    transform: scale(1.1);
+}
+
+.block__btn:active {
+    color: #fff;
+    transition: 0s;
+}
+
+.block__btn--red {
+    background-color: red;
+    color: #fff;
+}
+
+.block__btn--red:active {
+    color: #000;
+    transition: 0s;
+}
+
+
+.answer {
+    position: absolute;
+    background-color: #fff;
+    color: #000;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    top: calc(50% - 50px);
+    left: calc(50% - 100px);
+    padding-top: 10px;
+    border-radius: 10px;
+    display: none;
+}
+
+.answer__btn {
+    padding: 5px 15px;
+    background-color: greenyellow;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: .3s;
+    margin-top: 10px;
+}
+
+.answer__btn:hover {
+    transform: scale(1.1);
+}
+.answer__btn:active {
+    color: #fff;
+    transition: 0s;
+}
